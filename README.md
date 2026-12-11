@@ -15,13 +15,13 @@ Backend developer by trade (Java and Spring), full-stack the rest of the time. M
 
 Open source, one `docker compose up` away.
 
-| | |
-|---|---|
-| **[Ludorr](https://github.com/nathan71370/ludorr)** | Your whole video game library, every platform, shared with friends. |
-| **[Giftrr](https://github.com/nathan71370/giftrr)** | Family gift tracker: upcoming occasions, history, scores out of 10 and AI ideas. |
-| **[Tierlistrr](https://github.com/nathan71370/tierlistrr)** | Tier list maker for a group of friends or colleagues. |
-| **[Winerr](https://github.com/nathan71370/winerr)** | Wine cellar tracking. |
-| **[Convier](https://github.com/nathan71370/convier)** | Create an event, share a link, guests answer without an account. |
+<table>
+  <tr><td><a href="https://github.com/nathan71370/ludorr"><b>Ludorr</b></a></td><td>Your whole video game library, every platform, shared with friends.</td></tr>
+  <tr><td><a href="https://github.com/nathan71370/giftrr"><b>Giftrr</b></a></td><td>Family gift tracker: upcoming occasions, history, scores out of 10 and AI ideas.</td></tr>
+  <tr><td><a href="https://github.com/nathan71370/tierlistrr"><b>Tierlistrr</b></a></td><td>Tier list maker for a group of friends or colleagues.</td></tr>
+  <tr><td><a href="https://github.com/nathan71370/winerr"><b>Winerr</b></a></td><td>Wine cellar tracking.</td></tr>
+  <tr><td><a href="https://github.com/nathan71370/convier"><b>Convier</b></a></td><td>Create an event, share a link, guests answer without an account.</td></tr>
+</table>
 
 ### Also here
 
