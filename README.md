@@ -17,11 +17,21 @@ Open source, one `docker compose up` away.
 
 <table>
   <tr><td><a href="https://github.com/nathan71370/ludorr"><b>Ludorr</b></a></td><td>Your whole video game library, every platform, shared with friends.</td></tr>
+  <tr><td><a href="https://github.com/nathan71370/globrr"><b>Globrr</b></a></td><td>Your trips on a 3D globe, to share with friends. No API key.</td></tr>
+  <tr><td><a href="https://github.com/nathan71370/parcelrr"><b>Parcelrr</b></a></td><td>Parcel tracking that finds your parcels in your mail, follows them and notifies you. With an MCP server.</td></tr>
   <tr><td><a href="https://github.com/nathan71370/giftrr"><b>Giftrr</b></a></td><td>Family gift tracker: upcoming occasions, history, scores out of 10 and AI ideas.</td></tr>
+  <tr><td><a href="https://github.com/nathan71370/winerr"><b>Winerr</b></a></td><td>Wine cellar: bottles, racks, drink windows, market prices and an MCP server.</td></tr>
   <tr><td><a href="https://github.com/nathan71370/tierlistrr"><b>Tierlistrr</b></a></td><td>Tier list maker for a group of friends or colleagues.</td></tr>
-  <tr><td><a href="https://github.com/nathan71370/winerr"><b>Winerr</b></a></td><td>Wine cellar tracking.</td></tr>
   <tr><td><a href="https://github.com/nathan71370/convier"><b>Convier</b></a></td><td>Create an event, share a link, guests answer without an account.</td></tr>
 </table>
+
+### Building blocks
+
+What the apps above are made of, reusable on their own.
+
+- **[Inkrr](https://github.com/nathan71370/inkrr)** - a small design system: neutral black and white, two typefaces, one coloured element, light/dark and French/English buttons.
+- **[oidc-app-auth](https://github.com/nathan71370/oidc-app-auth)** - OIDC sign-in for small self-hosted apps: three routes and an encrypted session cookie, for Hono and any Fetch-API server.
+- **[infrarr-agent](https://github.com/nathan71370/infrarr-agent)** - a read-only monitoring agent (system metrics, containers, S.M.A.R.T., systemd), forked from the Beszel agent.
 
 ### Also here
 
@@ -32,8 +42,9 @@ Open source, one `docker compose up` away.
 ### Toolbox
 
 ```
-Backend     Java  -  Spring Boot  -  Rust  -  Node (Hono)  -  SQLite
-Frontend    TypeScript  -  React  -  Vue  -  Next.js  -  Astro
+Backend     Java  -  Spring Boot  -  Rust  -  Node (Hono)  -  SQLite  -  PostgreSQL
+Glue        OpenID Connect  -  MCP servers  -  PWA
+Frontend    TypeScript  -  React  -  Vue  -  Next.js  -  Astro  -  Three.js
 Mobile      Swift (iOS)  -  Kotlin / Compose (Android)
 Homelab     Docker  -  Traefik  -  Komodo  -  Tailscale  -  Home Assistant
 ```
