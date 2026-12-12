@@ -24,6 +24,7 @@ Open source, one `docker compose up` away.
   <tr><td><a href="https://github.com/nathan71370/tierlistrr"><b>Tierlistrr</b></a></td><td>Tier list maker for a group of friends or colleagues.</td></tr>
   <tr><td><a href="https://github.com/nathan71370/random"><b>Random</b></a></td><td>Twelve ways to let chance decide: wheel, fingers, dice, teams, short straw. No account, nothing on the server.</td></tr>
   <tr><td><a href="https://github.com/nathan71370/invitrr"><b>Invitrr</b></a></td><td>Create an event, share a link, guests answer without an account.</td></tr>
+  <tr><td><a href="https://github.com/nathan71370/trainerr"><b>Trainerr</b></a></td><td>Strength training at home on a tablet: guided sets, rest timer, XP, stats and Garmin Connect upload.</td></tr>
 </table>
 
 ### Building blocks
