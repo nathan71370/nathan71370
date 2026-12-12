@@ -22,6 +22,7 @@ Open source, one `docker compose up` away.
   <tr><td><a href="https://github.com/nathan71370/giftrr"><b>Giftrr</b></a></td><td>Family gift tracker: upcoming occasions, history, scores out of 10 and AI ideas.</td></tr>
   <tr><td><a href="https://github.com/nathan71370/winerr"><b>Winerr</b></a></td><td>Wine cellar: bottles, racks, drink windows, market prices and an MCP server.</td></tr>
   <tr><td><a href="https://github.com/nathan71370/tierlistrr"><b>Tierlistrr</b></a></td><td>Tier list maker for a group of friends or colleagues.</td></tr>
+  <tr><td><a href="https://github.com/nathan71370/random"><b>Random</b></a></td><td>Twelve ways to let chance decide: wheel, fingers, dice, teams, short straw. No account, nothing on the server.</td></tr>
   <tr><td><a href="https://github.com/nathan71370/convier"><b>Convier</b></a></td><td>Create an event, share a link, guests answer without an account.</td></tr>
 </table>
 
