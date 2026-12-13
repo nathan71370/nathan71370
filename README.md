@@ -26,6 +26,7 @@ Open source, one `docker compose up` away.
   <tr><td><a href="https://github.com/nathan71370/invitrr"><b>Invitrr</b></a></td><td>Create an event, share a link, guests answer without an account.</td></tr>
   <tr><td><a href="https://github.com/nathan71370/trainerr"><b>Trainerr</b></a></td><td>Strength training at home on a tablet: guided sets, rest timer, XP, stats and Garmin Connect upload.</td></tr>
   <tr><td><a href="https://github.com/nathan71370/parierr"><b>Parierr</b></a></td><td>Betting party game: friends take on challenges, everyone else bets chips from their phone. With a New Year's Eve countdown.</td></tr>
+  <tr><td><a href="https://github.com/nathan71370/marathon-plan"><b>Marathon Plan</b></a></td><td>Training plan for runners with a Garmin watch: builds the plan for your race, sends the sessions to the watch, reviews every run.</td></tr>
 </table>
 
 ### Building blocks
